@@ -1,31 +1,35 @@
-# Olá, eu sou o Bruno! 
+# Hey, I'm Bruno 👋
 
-### 👨‍💻 Desenvolvedor focado em Backend | APIs REST
-Atualmente me especializando na construção de sistemas robustos com **FastAPI**, com foco total em segurança, performance e na ponte entre a lógica do servidor e a interface do usuário.
+Backend developer based in Portugal, focused on Python and FastAPI.
 
-Tenho perfil autodidata e total disponibilidade para especialização em novas stacks ou metodologias internas conforme a necessidade do time.
+I'm self-taught, started with frontend, realized backend was where I wanted 
+to be, and have been building there ever since. I care about writing APIs that 
+actually work in production, not just locally.
 
----
-
-### 🛠️ Competências Principais
-* **Desenvolvimento de APIs:** Padrões RESTful avançados, FastAPI, Pydantic e operações CRUD.
-* **Integração Full-Stack:** Especialista em conectar Backends Python com interfaces JavaScript. Foco em comunicação HTTP, fluxo de dados JSON e gerenciamento de estado.
-* **Banco de Dados & ORM:** Modelagem relacional com SQLite e SQLAlchemy.
-* **Segurança & Autenticação:** Implementação de JWT (JSON Web Tokens) e criptografia de senhas com Bcrypt.
-* **Nuvem & DevOps:** Deploy e configuração de ambientes no Render, controle de versão com Git e gerenciamento de variáveis de ambiente.
+I pick up new stacks and internal tools quickly. If your team uses something 
+I haven't worked with yet, I'll learn it.
 
 ---
 
-### 📂 Projeto em Destaque: Sistema de Gerenciamento de Tarefas (TodoApp)
-Uma aplicação completa que demonstra a conexão fluida entre uma API Python e uma interface web.
-* **Backend:** Arquitetura limpa em FastAPI com documentação automática (Swagger/OpenAPI).
-* **Integração:** Responsável por toda a lógica de `fetch` e fluxo de dados assíncronos entre a UI e o servidor.
-* **Desafio Superado:** Configuração de deploy complexo no Render, garantindo persistência de dados e segurança de chaves.
+## What I work with
+
+**Backend:** Python · FastAPI · SQLAlchemy · Pydantic  
+**Databases:** PostgreSQL · TimescaleDB  
+**Auth:** JWT · bcrypt  
+**DevOps:** Docker · Docker Compose · Git  
+**Deploy:** Railway · Render  
 
 ---
 
-### 📖 Em Aperfeiçoamento
-* **Arquitetura de APIs:** Foco em escalabilidade e boas práticas de design de software.
-* **Lógica de Frontend:** Aprofundando a capacidade de leitura, depuração e otimização da integração com JavaScript.
+## What I'm building toward
+
+Docker in depth → Kubernetes → Azure
+
+The goal is to be the kind of backend developer who can take a project 
+from a local environment all the way to a scalable cloud deployment.
+
+---
+
+[LinkedIn](www.linkedin.com/in/bruno-mitchell-246b4a2a6) · [Email](brunomitchell.ofc@gmail.com)
 
 
